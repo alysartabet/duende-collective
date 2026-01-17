@@ -1,6 +1,8 @@
 # Duende Collective
 A creative technology studio for workshopping big ideas. 
 
+**Visit our site →** [duendecollective.com](https://duendecollective.com)
+
 ## Notice:
 This repository intentionally does not contain source code.
 
